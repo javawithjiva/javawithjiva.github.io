@@ -30,7 +30,7 @@ Beyond the JVM, I have deep experience with Operating Systems design, Kubernetes
 </div>
 
 <div class="jiva-portrait">
-  <img src="assets/images/azeem-jiva.png" alt="Azeem Jiva’s illustrated GitHub portrait beside the Java coffee cup" width="460" height="460" fetchpriority="high">
+  <img src="assets/images/azeem-jiva.jpg" alt="Azeem Jiva’s illustrated GitHub portrait beside the Java coffee cup" width="460" height="460" fetchpriority="high">
 </div>
 
 </section>
