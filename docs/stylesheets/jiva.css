@@ -28,3 +28,49 @@
     --md-code-hl-color--light: rgb(255 131 21 / 13%);
   }
 }
+
+/* =========================================
+   Java with Jiva — Homepage
+   ========================================= */
+
+@media screen {
+
+  /* Centred content and comfortable reading width */
+  .md-content__inner:has(> h1.jiva-home) {
+    width: min(70ch, 100% - 2rem);
+    margin-inline: auto;
+    padding-block: clamp(0.5rem, 2vw, 1.5rem) 2rem;
+    font-size: 0.85rem;
+    line-height: 1.7;
+  }
+
+  /* Main heading */
+  .md-typeset h1.jiva-home {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    margin-bottom: 0.5em;
+  }
+
+  /* Section headings */
+  .md-typeset h1.jiva-home ~ h2 {
+    margin: 1.6em 0 0.5em;
+    font-size: 1.5em;
+    line-height: 1.25;
+  }
+
+  /* Paragraph spacing */
+  .md-typeset h1.jiva-home ~ p {
+    margin: 0 0 1em;
+  }
+
+  /* Softer body text */
+  [data-md-color-scheme="slate"] h1.jiva-home ~ p {
+    color: #CBD5E1;
+  }
+
+  /* Keep emphasis bright */
+  .md-typeset h1.jiva-home ~ p strong {
+    color: var(--md-default-fg-color);
+  }
+}
