@@ -13,6 +13,10 @@ font.text = "IBM Plex Sans"
 font.code = "IBM Plex Mono"
 favicon = "assets/images/favicon.png"
 logo = "assets/images/jiva.svg"
+features = [
+    "navigation.tabs",
+    "navigation.tabs.sticky",
+]
 
 [project.theme.palette]
 scheme = "slate"
@@ -29,3 +33,4 @@ link = "https://www.linkedin.com/in/azeemjiva/"
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
 link = "https://github.com/azeemjiva"
+

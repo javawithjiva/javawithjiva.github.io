@@ -12,7 +12,6 @@ I bring over 25 years of combined experience in software engineering and managem
 
 Beyond the JVM, I have deep experience with Operating Systems design, Kubernetes, and platform infrastructure. Before moving into management, I was a hands-on contributor to the **Sun/Oracle HotSpot JVM compiler** at Sun and AMD, and I hold US Patents for code generation, virtualization, and graphics acceleration.
 
-[Published works](/articles/){ .md-button .md-button--primary }
 ## How I work
 
 My primary goal is to build a culture of **psychological safety** where every team member can do their best work. I believe that every voice should be heard and that authenticity drives performance.
