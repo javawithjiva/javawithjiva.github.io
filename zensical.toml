@@ -9,8 +9,6 @@ extra_css = ["stylesheets/jiva.css"]
 [project.theme]
 variant = "modern"
 language = "en"
-font.text = "IBM Plex Sans"
-font.code = "IBM Plex Mono"
 favicon = "assets/images/favicon.png"
 logo = "assets/images/jiva.svg"
 features = [

@@ -35,6 +35,27 @@ Beyond the JVM, I have deep experience with Operating Systems design, Kubernetes
 
 </section>
 
+<div class="jiva-columns" markdown="1">
+
+<section id="how-i-work" aria-labelledby="how-i-lead" markdown="1">
+
+## How I lead
+
+My primary goal is to build a culture of psychological safety where every team member can do their best work. I believe that every voice should be heard and that authenticity drives performance.
+
+I encourage healthy conflict focused on solving the problem at hand, rather than interpersonal friction. When challenges arise, I champion a blameless culture that focuses strictly on solutions and paths forward.
+
+</section>
+
+<section id="what-i-like-to-do" class="jiva-beyond" aria-labelledby="beyond-engineering" markdown="1">
+
+## Beyond engineering
+
+I hike the trails around the Bay Area and take longer trips into the wilderness, I am passionate about the outdoors and spend my free time hiking the trails in and around the Bay Area. My vacations are often centered on remote wilderness—most recently, a solitary trek through the pristine landscapes of Iceland. When I’m not hiking, you can find me immersed in classic Sci-Fi novels.
+
+</section>
+</div>
+
 <section class="jiva-selected" aria-labelledby="selected-work" markdown="1">
 
 ## Selected work
@@ -78,24 +99,3 @@ Evgeniya Maenkova and I ported the Compress benchmark to SPECjvm2008.
 </div>
 </div>
 </section>
-
-<div class="jiva-columns" markdown="1">
-
-<section id="how-i-work" aria-labelledby="how-i-lead" markdown="1">
-
-## How I lead
-
-My primary goal is to build a culture of psychological safety where every team member can do their best work. I believe that every voice should be heard and that authenticity drives performance.
-
-I encourage healthy conflict focused on solving the problem at hand, rather than interpersonal friction. When challenges arise, I champion a blameless culture that focuses strictly on solutions and paths forward.
-
-</section>
-
-<section id="what-i-like-to-do" class="jiva-beyond" aria-labelledby="beyond-engineering" markdown="1">
-
-## Beyond engineering
-
-I hike the trails around the Bay Area and take longer trips into the wilderness, including a solo trek through Iceland. Back home, I’m usually somewhere in the middle of a classic science fiction novel.
-
-</section>
-</div>
