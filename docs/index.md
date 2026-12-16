@@ -91,17 +91,6 @@ I encourage healthy conflict focused on solving the problem at hand, rather than
 
 </section>
 
-<section class="jiva-reading" aria-labelledby="writing" markdown="1">
-
-## Writing
-
-- *JVM performance* [Why did HotSpot compile my method three times?](writing/hotspot.md)
-- *Garbage collection* [Would I give the GPU a second job?](writing/gpu-gc.md)
-- *Leadership* [From JVM engineer to engineering manager](writing/leadership.md)
-
-</section>
-</div>
-
 <section id="what-i-like-to-do" class="jiva-beyond" aria-labelledby="beyond-engineering" markdown="1">
 
 ## Beyond engineering
