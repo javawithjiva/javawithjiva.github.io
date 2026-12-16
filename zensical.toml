@@ -26,6 +26,9 @@ accent = "custom"
 [project.extra]
 generator = false
 
+[project.plugins.search]
+enabled = false
+
 [[project.extra.social]]
 icon = "fontawesome/brands/linkedin"
 link = "https://www.linkedin.com/in/azeemjiva/"
