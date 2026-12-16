@@ -7,17 +7,21 @@ copyright = "Copyright &copy; 2025 Azeem Jiva"
 extra_css = ["stylesheets/jiva.css"]
 
 [project.theme]
-scheme = "slate"
 variant = "modern"
 language = "en"
-font.text = " IBM Plex Sans"
+font.text = "IBM Plex Sans"
 font.code = "IBM Plex Mono"
 favicon = "assets/images/favicon.png"
 logo = "assets/images/favicon.png"
 
+[project.theme.palette]
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+
 [project.extra]
 generator = false
-  
+
 [[project.extra.social]]
 icon = "fontawesome/brands/linkedin"
 link = "https://www.linkedin.com/in/azeemjiva/"
