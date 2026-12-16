@@ -47,7 +47,7 @@ I encourage healthy conflict focused on solving the problem at hand, rather than
 
 </section>
 
-<section id="what-i-like-to-do" class="jiva-beyond" aria-labelledby="beyond-engineering" markdown="1">
+<section id="what-i-like-to-do" aria-labelledby="beyond-engineering" markdown="1">
 
 ## Beyond engineering
 
