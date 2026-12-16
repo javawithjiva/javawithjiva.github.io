@@ -4,7 +4,7 @@ site_url = "https://www.javawithjiva.com/"
 site_description = "Azeem's personal website - Java with Jiva"
 site_author = "Azeem Jiva"
 copyright = "Copyright &copy; 2025 Azeem Jiva"
-extra_css = "stylesheets/jiva.css"
+extra_css = ["stylesheets/jiva.css"]
 
 [project.theme]
 scheme = "slate"
