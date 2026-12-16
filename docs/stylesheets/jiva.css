@@ -1,41 +1,118 @@
 @media screen {
   body[data-md-color-scheme="slate"] {
-    /* Java with Jiva brand colours */
-    --jiva-navy: #061536;
-    --jiva-orange: #FF8315;
-    --jiva-white: #FFFFFF;
+    /* Brand and reading colours */
+    --jiva-navy:      #0B1528;
+    --jiva-surface:   #14233C;
+    --jiva-border:    #293C58;
+    --jiva-heading:   #F5F8FF;
+    --jiva-text:      #CFDAEB;
+    --jiva-muted:     #A2B4CD;
+    --jiva-link:      #94C7FF;
+    --jiva-orange:    #FF8315;
+    --jiva-hover:     #FFAD66;
 
-    /* Background and typography */
+    /* Page, navigation and typography */
     --md-default-bg-color: var(--jiva-navy);
-    --md-default-bg-color--light: rgb(6 21 54 / 94%);
-    --md-default-fg-color: var(--jiva-white);
-    --md-default-fg-color--light: rgb(255 255 255 / 76%);
+    --md-default-bg-color--light: rgb(11 21 40 / 95%);
+    --md-default-bg-color--lighter: rgb(11 21 40 / 36%);
+    --md-default-bg-color--lightest: rgb(11 21 40 / 12%);
+    --md-default-fg-color: var(--jiva-heading);
+    --md-default-fg-color--light: var(--jiva-muted);
+    --md-default-fg-color--lighter: rgb(162 180 205 / 48%);
+    --md-default-fg-color--lightest: var(--jiva-border);
+    --md-typeset-color: var(--jiva-text);
+    --md-typeset-a-color: var(--jiva-link);
 
-    /* Links and primary buttons */
+    /* Orange marks the current page and primary actions. */
     --md-primary-fg-color: var(--jiva-orange);
+    --md-primary-fg-color--light: var(--jiva-hover);
+    --md-primary-fg-color--dark: #DB6906;
     --md-primary-bg-color: var(--jiva-navy);
-    --md-typeset-a-color: var(--jiva-orange);
-
-    /* Navigation and interactive elements */
     --md-accent-fg-color: var(--jiva-orange);
     --md-accent-bg-color: var(--jiva-navy);
-    --md-accent-fg-color--transparent: rgb(255 131 21 / 13%);
+    --md-accent-fg-color--transparent: rgb(255 131 21 / 12%);
 
-    /* Code blocks */
-    --md-code-bg-color: #102448;
-    --md-code-fg-color: var(--jiva-white);
+    /* The modern search dialog expects space-separated RGB channels. */
+    --color-foreground: 245 248 255;
+    --color-background: 11 21 40;
+    --color-background-subtle: 20 35 60;
+    --color-backdrop: 6 13 26;
+
+    /* Java snippets */
+    --md-code-bg-color: var(--jiva-surface);
+    --md-code-bg-color--light: rgb(20 35 60 / 90%);
+    --md-code-bg-color--lighter: rgb(20 35 60 / 54%);
+    --md-code-fg-color: var(--jiva-heading);
     --md-code-hl-color: var(--jiva-orange);
-    --md-code-hl-color--light: rgb(255 131 21 / 13%);
+    --md-code-hl-color--light: var(--md-accent-fg-color--transparent);
+    --md-code-hl-name-color: var(--jiva-heading);
+    --md-code-hl-keyword-color: var(--jiva-link);
+    --md-code-hl-function-color: #C9BCFF;
+    --md-code-hl-string-color: #8EDCC1;
+    --md-code-hl-number-color: var(--jiva-hover);
+    --md-code-hl-constant-color: var(--jiva-hover);
+    --md-code-hl-special-color: #FFB5C3;
+    --md-code-hl-comment-color: var(--jiva-muted);
+    --md-code-hl-punctuation-color: var(--jiva-text);
+    --md-code-hl-operator-color: var(--jiva-text);
   }
-}
 
-/* =========================================
-   Java with Jiva — Homepage
-   ========================================= */
+  /* Reading colours */
+  body[data-md-color-scheme="slate"] .md-content .md-typeset h1.jiva-home ~ p {
+    color: var(--jiva-text);
+  }
 
-@media screen {
+  body[data-md-color-scheme="slate"] .md-content .md-typeset
+    :is(h1, h2, h3, h4, h5, h6, strong) {
+    color: var(--jiva-heading);
+  }
 
-  /* Centred content and comfortable reading width */
+  body[data-md-color-scheme="slate"] .md-content .md-typeset a strong {
+    color: inherit;
+  }
+
+  /* Links, buttons and keyboard focus */
+  body[data-md-color-scheme="slate"] .md-content .md-typeset
+    :is(p, li, td) a:not([class]):is(:hover, :focus-visible) {
+    color: var(--jiva-heading);
+    text-decoration-color: var(--jiva-orange);
+  }
+
+  body[data-md-color-scheme="slate"] .md-typeset .md-button--primary:is(:hover, :focus) {
+    color: var(--jiva-navy);
+    background-color: var(--jiva-hover);
+    opacity: 1;
+  }
+
+  body[data-md-color-scheme="slate"] :is(a, button):focus-visible {
+    outline: 2px solid var(--jiva-link);
+    outline-offset: 3px;
+  }
+
+  /* Navigation, footer and search */
+  body[data-md-color-scheme="slate"] .md-tabs__item--active {
+    color: var(--jiva-orange);
+    border-color: currentColor;
+  }
+
+  body[data-md-color-scheme="slate"] :is(.md-footer-meta, .md-search__button) {
+    background-color: var(--jiva-surface);
+  }
+
+  body[data-md-color-scheme="slate"] .md-search__button:hover {
+    background-color: var(--jiva-border);
+  }
+
+  body[data-md-color-scheme="slate"] .md-dialog {
+    color: var(--jiva-navy);
+  }
+
+  body[data-md-color-scheme="slate"] ::selection {
+    background: var(--jiva-link);
+    color: var(--jiva-navy);
+  }
+
+  /* Homepage layout and responsive typography */
   .md-content__inner:has(> h1.jiva-home) {
     width: min(70ch, 100% - 2rem);
     margin-inline: auto;
@@ -44,7 +121,6 @@
     line-height: 1.7;
   }
 
-  /* Main heading */
   .md-typeset h1.jiva-home {
     font-size: clamp(1.8rem, 4vw, 2.6rem);
     line-height: 1.12;
@@ -52,24 +128,16 @@
     margin-bottom: 0.5em;
   }
 
-  /* Section headings */
   .md-typeset h1.jiva-home ~ h2 {
     margin: 1.6em 0 0.5em;
     font-size: 1.5em;
     line-height: 1.25;
   }
 
-  /* Paragraph spacing */
   .md-typeset h1.jiva-home ~ p {
     margin: 0 0 1em;
   }
 
-  /* Softer body text */
-  [data-md-color-scheme="slate"] h1.jiva-home ~ p {
-    color: #CBD5E1;
-  }
-
-  /* Keep emphasis bright */
   .md-typeset h1.jiva-home ~ p strong {
     color: var(--md-default-fg-color);
   }
