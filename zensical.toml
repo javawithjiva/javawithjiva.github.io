@@ -12,7 +12,7 @@ language = "en"
 font.text = "IBM Plex Sans"
 font.code = "IBM Plex Mono"
 favicon = "assets/images/favicon.png"
-logo = "assets/images/favicon.png"
+logo = "assets/images/jiva.svg"
 
 [project.theme.palette]
 scheme = "slate"
