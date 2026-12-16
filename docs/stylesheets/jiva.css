@@ -58,10 +58,6 @@
   }
 
   /* Reading colours */
-  body[data-md-color-scheme="slate"] .md-content .md-typeset h1.jiva-home ~ p {
-    color: var(--jiva-text);
-  }
-
   body[data-md-color-scheme="slate"] .md-content .md-typeset
     :is(h1, h2, h3, h4, h5, h6, strong) {
     color: var(--jiva-heading);
@@ -112,33 +108,281 @@
     color: var(--jiva-navy);
   }
 
-  /* Homepage layout and responsive typography */
-  .md-content__inner:has(> h1.jiva-home) {
-    width: min(70ch, 100% - 2rem);
-    margin-inline: auto;
-    padding-block: clamp(0.5rem, 2vw, 1.5rem) 2rem;
-    font-size: 0.85rem;
-    line-height: 1.7;
+  /* Shared measure. Keep the existing Zensical tabs and mobile drawer. */
+  .md-grid { max-width: 55rem; }
+  .md-content { min-width: 0; }
+  .md-content__inner.md-typeset {
+    font-size: max(.85rem, 1.0625em);
+    line-height: 1.65;
+    padding-bottom: 2rem;
+    overflow-wrap: anywhere;
   }
-
-  .md-typeset h1.jiva-home {
-    font-size: clamp(1.8rem, 4vw, 2.6rem);
+  .md-typeset .headerlink { font-size: .7em; }
+  .md-typeset :is(h1,h2,h3) { text-wrap: balance; }
+  .md-typeset h1 {
+    font-size: clamp(2em, 3.7vw, 2.8em);
+    font-weight: 700;
+    letter-spacing: -.04em;
     line-height: 1.12;
-    letter-spacing: -0.035em;
-    margin-bottom: 0.5em;
+    margin-bottom: .5em;
+  }
+  .md-typeset h2 {
+    font-weight: 650;
+    font-size: 1.65em;
+    line-height: 1.22;
+    letter-spacing: -.026em;
+    margin: 1.65em 0 .65em;
+  }
+  .md-typeset .jiva-home { color: var(--jiva-text); }
+  .md-typeset .jiva-home .headerlink { display: none; }
+  .md-main__inner:has(.jiva-home) { margin-top: 0; }
+  .md-content__inner:has(.jiva-home)::before { display: none; }
+  .jiva-home section { scroll-margin-top: 6rem; }
+  .md-typeset .jiva-home h2 { margin-top: 0; }
+  .md-typeset .jiva-home p { margin: 0 0 .8em; }
+
+  /* Portrait and introduction */
+  .jiva-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.53fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1rem, 5vw, 3.6rem);
+    padding: clamp(2rem, 4.6vw, 3.7rem) 0;
+  }
+  .md-typeset .jiva-hero h1 {
+    font-size: clamp(2.65em, 5.8vw, 4.25em);
+    line-height: 1.04;
+    letter-spacing: -.05em;
+    margin: 0 0 .18em;
+  }
+  .md-typeset .jiva-hero .jiva-role {
+    font-size: clamp(1em, 1.55vw, 1.18em);
+    line-height: 1.45;
+    font-weight: 500;
+    color: var(--jiva-orange);
+    margin-bottom: 1.1em;
+  }
+  .jiva-role span { padding-inline: .15em; }
+  .jiva-portrait {
+    width: min(82%, 15.4rem);
+    aspect-ratio: 1;
+    justify-self: center;
+    display: grid;
+    place-items: center;
+    position: relative;
+    isolation: isolate;
+  }
+  .jiva-portrait::before,
+  .jiva-portrait::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+  }
+  .jiva-portrait::before {
+    inset: -13%;
+    border-radius: 50%;
+    background:
+      radial-gradient(circle at 80% 18%, var(--jiva-orange) 0 1.25%, transparent 1.5%),
+      radial-gradient(circle at 15% 76%, var(--jiva-link) 0 .78%, transparent 1%),
+      radial-gradient(circle, transparent 48.7%, #496184 49% 49.2%, transparent 49.5% 61.3%, var(--jiva-border) 61.5% 61.8%, transparent 62%);
+  }
+  .jiva-portrait::after {
+    inset: -13% -25%;
+    background: radial-gradient(#7694c44a .9px, transparent 1px) center / 15px 15px;
+    mask-image: radial-gradient(ellipse, transparent 40%, black 56%, transparent 73%);
+  }
+  .md-typeset .jiva-portrait img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    box-shadow: 0 0 0 5px var(--jiva-navy), 0 0 0 6px #445e80;
+  }
+  .md-typeset .jiva-actions p {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .7em 1.45em;
+    margin: 1.65em 0 0;
+  }
+  .md-typeset .jiva-actions a {
+    display: inline-flex;
+    align-items: center;
+    gap: .45em;
+    min-height: 44px;
+    font-size: .94em;
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .md-typeset .jiva-actions .md-button--primary {
+    background: var(--jiva-orange);
+    color: var(--jiva-navy);
+    border: none;
+    border-radius: 8px;
+    padding: .75em 1.35em;
+    font-weight: 700;
+    box-shadow: none;
+  }
+  .md-typeset .jiva-actions .twemoji { width: 1.15em; height: 1.15em; }
+
+  /* Selected work */
+  .jiva-selected, .jiva-columns, .jiva-beyond {
+    padding-block: clamp(1.6rem, 3.2vw, 2.4rem);
+    border-top: 1px solid var(--jiva-border);
+  }
+  .jiva-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.1em;
+  }
+  .jiva-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--jiva-border);
+    border-radius: 13px;
+    background: linear-gradient(145deg, var(--jiva-surface), #101e34);
+    padding: clamp(1.1em, 1.9vw, 1.5em);
+  }
+  .jiva-card:is(:hover,:focus-within) { border-color: var(--jiva-link); }
+  .jiva-home .jiva-kind,
+  .md-typeset :is(.jiva-posts, .jiva-reading, .jiva-work ~ ul) li em:first-child {
+    display: flex;
+    align-items: center;
+    gap: .65em;
+    margin: 0 0 .42em;
+    font: 500 .8em/1.4 var(--md-code-font-family, "IBM Plex Mono", monospace);
+    text-transform: uppercase;
+    letter-spacing: .075em;
+    color: var(--jiva-orange);
+  }
+  .md-typeset .jiva-kind .twemoji { width: 1.7em; height: 1.7em; }
+  .md-typeset .jiva-kind .twemoji svg { fill: none; stroke-width: 1.75; }
+  .md-typeset .jiva-card h3 {
+    margin: 0 0 .5em;
+    line-height: 1.23;
+    font-size: 1.27em;
+    font-weight: 700;
+    letter-spacing: -.02em;
+  }
+  .md-typeset .jiva-card p { font-size: .96em; line-height: 1.52; }
+  .md-typeset .jiva-card p:last-child {
+    margin: auto 0 0;
+    padding-top: .5em;
+    font-weight: 500;
+  }
+  .jiva-card a::after { content: ""; position: absolute; inset: 0; border-radius: 13px; }
+  .jiva-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8%;
+  }
+  .md-typeset .jiva-beyond { padding-bottom: .5em; }
+  .md-typeset .jiva-beyond p { max-width: 78ch; }
+  .md-typeset .jiva-beyond figure { margin: 1.35em 0 0; width: 100%; display: block; }
+  .md-typeset .jiva-beyond img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3.65;
+    object-fit: cover;
+    object-position: center 58%;
+    display: block;
+    border-radius: 12px;
+  }
+  .md-typeset .jiva-beyond figcaption {
+    color: var(--jiva-muted);
+    font-size: .81em;
+    font-style: normal;
+    margin: .65em 0 0;
+    text-align: left;
+    max-width: none;
   }
 
-  .md-typeset h1.jiva-home ~ h2 {
-    margin: 1.6em 0 0.5em;
-    font-size: 1.5em;
-    line-height: 1.25;
+  /* Publication entries and essays */
+  .md-typeset :is(.jiva-reading, .jiva-posts) ul,
+  .md-typeset .jiva-work ~ ul { margin: 0; padding: 0; list-style: none; }
+  .md-typeset :is(.jiva-reading ul, .jiva-posts ul, .jiva-work ~ ul) > li {
+    margin: 0;
+    padding: 1.2em 0;
+    border-top: 1px solid var(--jiva-border);
+    list-style: none;
+  }
+  .md-typeset :is(.jiva-reading ul, .jiva-posts ul, .jiva-work ~ ul) > li:first-child { padding-top: 0; border: none; }
+  .md-typeset :is(.jiva-reading ul, .jiva-posts ul, .jiva-work ~ ul) > li:last-child { padding-bottom: 0; }
+  .md-typeset :is(.jiva-reading, .jiva-posts, .jiva-work ~ ul) li p { margin: 0; }
+  .md-typeset :is(.jiva-reading, .jiva-posts, .jiva-work ~ ul) li em:first-child + :is(a,strong) {
+    display: block;
+    width: fit-content;
+    font-size: 1.17em;
+    font-weight: 650;
+    letter-spacing: -.012em;
+    line-height: 1.35;
+    margin: 0 0 .32em;
+    text-decoration: none;
+  }
+  .md-typeset :is(.jiva-reading, .jiva-posts, .jiva-work ~ ul) li em + a:is(:hover,:focus-visible) {
+    text-decoration: underline;
+    text-underline-offset: .18em;
+  }
+  .md-typeset .jiva-posts { margin-top: 2.4em; }
+  .md-content__inner:has(.jiva-essay, .jiva-list-title) {
+    max-width: min(72ch, 100% - 2rem);
+    margin-inline: auto;
+    padding-top: .5em;
+    line-height: 1.72;
+  }
+  .md-typeset .jiva-essay + p em {
+    color: var(--jiva-orange);
+    font-size: .9em;
+    font-weight: 500;
+    font-style: normal;
+  }
+  .md-typeset .jiva-return {
+    display: inline-block;
+    padding: .8em 0;
+    margin-top: 1em;
   }
 
-  .md-typeset h1.jiva-home ~ p {
-    margin: 0 0 1em;
+  @media (max-width: 56em) {
+    .jiva-hero { gap: 1.1rem; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); }
+    .jiva-cards { gap: .75em; }
+    .jiva-card { padding: 1em; }
+    .jiva-columns { gap: 5%; }
+    .md-typeset .jiva-actions p { gap: .5em 1em; }
   }
-
-  .md-typeset h1.jiva-home ~ p strong {
-    color: var(--md-default-fg-color);
+  @media (max-width: 44em) {
+    .md-typeset .jiva-hero {
+      display: block;
+      position: relative;
+      padding-block: 1.7rem 1.9rem;
+    }
+    .jiva-portrait {
+      position: absolute;
+      width: clamp(3.45rem, 17vw, 4.35rem);
+      right: 3%;
+      top: 1.72rem;
+    }
+    .md-typeset .jiva-hero h1 {
+      font-size: clamp(2em, 8.2vw, 2.8em);
+      margin-right: 4.75rem;
+    }
+    .md-typeset .jiva-hero .jiva-role {
+      margin: .45em 4.75rem 1.45em 0;
+      font-size: .94em;
+      text-wrap: balance;
+    }
+    .md-typeset .jiva-actions p { gap: .4em 1em; margin-top: 1.25em; }
+    .md-typeset .jiva-actions a { font-size: .91em; }
+    .md-typeset .jiva-actions .md-button--primary { padding: .7em 1em; }
+    .jiva-cards, .jiva-columns { grid-template-columns: 1fr; gap: 1em; }
+    .jiva-card { padding: 1.25em; }
+    .jiva-columns { gap: 1.7em; }
+    .md-typeset .jiva-beyond img { aspect-ratio: 1.7; }
+  }
+  @media (max-width: 26em) {
+    .md-typeset .jiva-actions .md-button--primary { width: 100%; justify-content: center; }
+    .md-typeset .jiva-actions p { column-gap: 1.5em; }
   }
 }
