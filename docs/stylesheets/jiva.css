@@ -1,0 +1,30 @@
+@media screen {
+  body[data-md-color-scheme="slate"] {
+    /* Java with Jiva brand colours */
+    --jiva-navy: #061536;
+    --jiva-orange: #FF8315;
+    --jiva-white: #FFFFFF;
+
+    /* Background and typography */
+    --md-default-bg-color: var(--jiva-navy);
+    --md-default-bg-color--light: rgb(6 21 54 / 94%);
+    --md-default-fg-color: var(--jiva-white);
+    --md-default-fg-color--light: rgb(255 255 255 / 76%);
+
+    /* Links and primary buttons */
+    --md-primary-fg-color: var(--jiva-orange);
+    --md-primary-bg-color: var(--jiva-navy);
+    --md-typeset-a-color: var(--jiva-orange);
+
+    /* Navigation and interactive elements */
+    --md-accent-fg-color: var(--jiva-orange);
+    --md-accent-bg-color: var(--jiva-navy);
+    --md-accent-fg-color--transparent: rgb(255 131 21 / 13%);
+
+    /* Code blocks */
+    --md-code-bg-color: #102448;
+    --md-code-fg-color: var(--jiva-white);
+    --md-code-hl-color: var(--jiva-orange);
+    --md-code-hl-color--light: rgb(255 131 21 / 13%);
+  }
+}
