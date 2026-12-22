@@ -7,7 +7,7 @@ hide:
 
 # Published works { .jiva-work }
 
-Talks, research and code from my work on the JVM and distributed systems. For a closer look at the engineering decisions, [read my essays](writing/index.md).
+Talks, research and code from my work on the JVM and distributed systems. 
 
 ## Presentations
 
@@ -63,7 +63,7 @@ Talks, research and code from my work on the JVM and distributed systems. For a 
 
 - *US 8,301,672 · Granted 2012*
   [GPU-Assisted Garbage Collection](https://patents.google.com/patent/US8301672B2/en)
-  Gary Frost and I described how a second processor could help identify memory to reclaim. [Revisiting the design](writing/gpu-gc.md)
+  Gary Frost and I described how a second processor could help identify memory to reclaim. 
 
 ## Interviews
 
